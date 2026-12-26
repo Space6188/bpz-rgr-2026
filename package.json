@@ -1,0 +1,25 @@
+{
+  "name": "bpz-rgr",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || ^22.12.0 || >=24.0.0"
+  },
+  "scripts": {
+    "build": "rsbuild build",
+    "start": "npm run build && node backend/index.js",
+    "test": "node check.mjs"
+  },
+  "dependencies": {
+    "express": "4.22.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "node-forge": "1.4.4"
+  },
+  "devDependencies": {
+    "@rsbuild/core": "2.3.6",
+    "@rsbuild/plugin-react": "2.1.1",
+    "node": "24.22.3"
+  }
+}
